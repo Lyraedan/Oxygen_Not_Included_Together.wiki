@@ -1,5 +1,3 @@
-# 📁 Google Drive Setup Guide
-
 Welcome to the **ONI Multiplayer** Google Drive integration setup page! This guide will help you configure Google Drive so you can upload and share save files with other players.
 
 (Only the host of the session needs to do this)
