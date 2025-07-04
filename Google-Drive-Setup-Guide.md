@@ -39,10 +39,10 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 - Click: **Next**
 - Click: **Create**
 4. Click on **Audience**
-5. Go to: **Test users**
-6. Click "Add users"
-7. Add your Google account email and hit **Save**
-8. Ensure your email shows up in "User information"
+- Go to: **Test users**
+- Click "Add users"
+- Add your Google account email and hit **Save**
+- Ensure your email shows up in "User information"
 
 ---
 
