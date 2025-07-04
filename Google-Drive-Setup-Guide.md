@@ -65,7 +65,6 @@ Place the downloaded `credentials.json` file in a location where you want it (th
 "GoogleDrive": {
     "CredentialsPath": "D:/Oxygen Not Included Modding/Google Drive Auth/credentials.json",
     "TokenPath": "D:/Oxygen Not Included Modding/Google Drive Auth/token",
-    "DriveFolderId": "",
     "ApplicationName": "Oxygen Not Included Multiplayer"
   }
 ```
