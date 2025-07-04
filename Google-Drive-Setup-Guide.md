@@ -86,14 +86,11 @@ Place the downloaded `credentials.json` file in a location where you want it (th
 1. **What is credentials.json?**  
    → The app’s client ID/secret from your Google Cloud project.
 
-2. **What is token.json?**  
+2. **What is token?**  
    → The user’s secure OAuth tokens so you don’t have to sign in every time.
 
 3. **What if I get “Access blocked” or 403 access_denied?**  
    → Make sure you added your Google account to the **Test Users** in the consent screen.
-
-4. **What if I want anyone to use it publicly?**  
-   → You will need to submit the app for Google OAuth verification, including a privacy policy and demonstration video.
 
 ---
 
