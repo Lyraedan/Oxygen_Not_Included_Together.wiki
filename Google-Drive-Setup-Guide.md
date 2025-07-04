@@ -1,0 +1,99 @@
+# 📁 Google Drive Setup Guide
+
+Welcome to the **ONI Multiplayer** Google Drive integration setup page! This guide will help you configure Google Drive so you can upload and share save files with other players.
+
+---
+
+## ✅ Step 1: Create a Google Cloud Project
+
+1. Go to [Google Cloud Console](https://console.cloud.google.com/).  
+2. Click **Select project** → **New Project**  
+3. Enter a name (e.g. `ONI Multiplayer Saves`)  
+4. Click **Create**
+
+---
+
+## ✅ Step 2: Enable the Google Drive API
+
+1. Inside the Cloud Console, select your project.  
+2. Navigate to: **APIs & Services → Library**
+
+3. Search for **Google Drive API**  
+4. Click **Enable**
+
+---
+
+## ✅ Step 3: Configure the OAuth Consent Screen
+
+1. Go to:  **APIs & Services → OAuth consent screen**
+2. Choose **External** user type  
+3. Fill in:
+- **App name**: Oxygen Not Included Multiplayer  
+- **User support email**: your email  
+- **Developer contact email**: your email 
+4. Leave logo blank (optional)  
+5. Under **Scopes**, leave the defaults (the Drive API will request DriveFile scope automatically)  
+6. Under **Test Users**, add your Google account email so you can test  
+7. Save and continue until you see the summary
+
+---
+
+## ✅ Step 4: Create OAuth Credentials
+
+1. Go to:  **APIs & Services → Credentials**
+2. Click **Create Credentials → OAuth client ID**  
+3. Choose **Desktop App**  
+4. Name it something like: "ONI Multiplayer Desktop Client"
+5. Click **Create**  
+6. Click **Download JSON** and save this as: **credentials.json** somewhere you can find it.
+
+---
+
+## ✅ Step 5: Place credentials.json
+
+Place the downloaded `credentials.json` file in a location where you want it (this can be anywhere) and specify it in your mod configuration, for example:
+
+```json
+"GoogleDrive": {
+    "CredentialsPath": "D:/Oxygen Not Included Modding/Google Drive Auth/credentials.json",
+    "TokenPath": "D:/Oxygen Not Included Modding/Google Drive Auth/token",
+    "DriveFolderId": "",
+    "ApplicationName": "Oxygen Not Included Multiplayer"
+  }
+```
+
+---
+
+## ✅ Step 6: Run the Mod and Authorize
+
+1. Launch the mod.  
+2. It will automatically open a browser asking you to sign in with Google and approve Drive permissions.  
+3. Approve the requested scopes.  
+4. The mod will then save a token file inside your specified `token` folder.  
+5. That’s it — your mod is now ready to upload saves to Google Drive!
+
+---
+
+## 🟦 FAQ
+
+1. **What is credentials.json?**  
+   → The app’s client ID/secret from your Google Cloud project.
+
+2. **What is token.json?**  
+   → The user’s secure OAuth tokens so you don’t have to sign in every time.
+
+3. **What if I get “Access blocked” or 403 access_denied?**  
+   → Make sure you added your Google account to the **Test Users** in the consent screen.
+
+4. **What if I want anyone to use it publicly?**  
+   → You will need to submit the app for Google OAuth verification, including a privacy policy and demonstration video.
+
+---
+
+## 🟦 Quick Links
+
+- [Google Cloud Console](https://console.cloud.google.com/)  
+- [OAuth Consent Screen](https://console.cloud.google.com/apis/credentials/consent)  
+- [API Credentials](https://console.cloud.google.com/apis/credentials)
+
+---
