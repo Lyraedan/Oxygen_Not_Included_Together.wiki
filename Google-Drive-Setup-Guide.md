@@ -26,15 +26,23 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 ## ✅ Step 3: Configure the OAuth Consent Screen
 
 1. Go to:  **APIs & Services → OAuth consent screen**
-2. Choose **External** user type  
+2. Click **Get started**
 3. Fill in:
 - **App name**: Oxygen Not Included Multiplayer  
-- **User support email**: your email  
-- **Developer contact email**: your email 
-4. Leave logo blank (optional)  
-5. Under **Scopes**, leave the defaults (the Drive API will request DriveFile scope automatically)  
-6. Under **Test Users**, add your Google account email so you can test  
-7. Save and continue until you see the summary
+- **User support email**: your email 
+- Click: **Next**
+- In **Audience**: Select **External**
+- Click: **Next**
+- Set Contact Information to your email.
+- Click: **Next**
+- Agree to [Google API Services: User Data Policy.](https://developers.google.com/terms/api-services-user-data-policy)
+- Click: **Next**
+- Click: **Create**
+4. Click on **Audience**
+5. Go to: **Test users**
+6. Click "Add users"
+7. Add your Google account email and hit **Save**
+8. Ensure your email shows up in "User information"
 
 ---
 
@@ -68,9 +76,8 @@ Place the downloaded `credentials.json` file in a location where you want it (th
 
 1. Launch the mod.  
 2. It will automatically open a browser asking you to sign in with Google and approve Drive permissions.  
-3. Approve the requested scopes.  
-4. The mod will then save a token file inside your specified `token` folder.  
-5. That’s it — your mod is now ready to upload saves to Google Drive!
+3. The mod will then save a token file inside your specified `token` folder.  
+4. That’s it — your mod is now ready to upload saves to Google Drive!
 
 ---
 
