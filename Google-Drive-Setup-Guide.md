@@ -4,7 +4,7 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 
 ---
 
-## ✅ Step 1: Create a Google Cloud Project
+## Step 1: Create a Google Cloud Project
 
 1. Go to [Google Cloud Console](https://console.cloud.google.com/).  
 2. Click **Select project** → **New Project**  
@@ -13,7 +13,7 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 
 ---
 
-## ✅ Step 2: Enable the Google Drive API
+## Step 2: Enable the Google Drive API
 
 1. Inside the Cloud Console, select your project.  
 2. Navigate to: **APIs & Services → Library**
@@ -23,7 +23,7 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 
 ---
 
-## ✅ Step 3: Configure the OAuth Consent Screen
+## Step 3: Configure the OAuth Consent Screen
 
 1. Go to:  **APIs & Services → OAuth consent screen**
 2. Click **Get started**
@@ -46,7 +46,7 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 
 ---
 
-## ✅ Step 4: Create OAuth Credentials
+## Step 4: Create OAuth Credentials
 
 1. Go to:  **APIs & Services → Credentials**
 2. Click **Create Credentials → OAuth client ID**  
@@ -57,7 +57,7 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 
 ---
 
-## ✅ Step 5: Place credentials.json
+## Step 5: Place credentials.json
 
 Place the downloaded `credentials.json` file in a location where you want it (this can be anywhere) and specify it in your mod configuration, for example:
 
@@ -72,7 +72,7 @@ Place the downloaded `credentials.json` file in a location where you want it (th
 
 ---
 
-## ✅ Step 6: Run the Mod and Authorize
+## Step 6: Run the Mod and Authorize
 
 1. Launch the mod.  
 2. It will automatically open a browser asking you to sign in with Google and approve Drive permissions.  
