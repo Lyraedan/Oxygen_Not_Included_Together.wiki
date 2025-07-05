@@ -74,7 +74,7 @@ If done correctly the game will detect this and automate the setup.
 ## Step 6: Run the Mod and Authorize
 
 1. Launch the mod. (If you already have the game open and the mod loaded, restart the game) 
-2. It will automatically open a browser asking you to sign in with Google and approve Drive permissions.  
+2. It will automatically open a browser asking you to sign in with the Google account you added as a tester and approve Drive permissions.  
 3. The mod will then save a token file inside your specified `token` folder.  
 4. That’s it — your mod is now ready to upload saves to Google Drive!
 5. If everything is done correctly the little cloud icon on the main menu will be green and the "Host Game" button will no longer say "[Setup]"
