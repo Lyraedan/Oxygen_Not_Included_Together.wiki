@@ -59,15 +59,15 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 
 ## Step 5: Place credentials.json
 
-Place the downloaded `credentials.json` file in a location where you want it (this can be anywhere) and specify it in your mod configuration, for example:
+Place the downloaded `credentials.json` file in the mod directory.
 
 ```json
 "GoogleDrive": {
-    "CredentialsPath": "D:/Oxygen Not Included Modding/Google Drive Auth/credentials.json",
-    "TokenPath": "D:/Oxygen Not Included Modding/Google Drive Auth/token",
     "ApplicationName": "Oxygen Not Included Multiplayer"
   }
 ```
+
+If done correctly the game will detect this and automate the setup.
 
 ---
 
