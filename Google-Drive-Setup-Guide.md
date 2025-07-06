@@ -69,7 +69,7 @@ Place the downloaded `credentials.json` file in the mod directory.
     "ApplicationName": "Oxygen Not Included Multiplayer"
   }
 ```
-> The multiplayer_settings.json file is generated in the mod directory on first load.
+> The multiplayer_settings.json file is generated in the mod directory when loading the mod for the first time (If it doesn't exist).
 
 If done correctly the game will detect this and automate the setup.
 
