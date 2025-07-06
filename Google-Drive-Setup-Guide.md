@@ -63,7 +63,7 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 Place the downloaded `credentials.json` file in the mod directory.
 > The mod directory is the folder to which the mod files are stored
 
-Optionally in the multiplayer settings if you gave your Google Cloud application a unique name you can set it in GoogleDrive section under Host settings
+**Optionally:** in the multiplayer settings if you gave your Google Cloud application a unique name you can set it in GoogleDrive section under Host settings
 ```json
 "GoogleDrive": {
     "ApplicationName": "Oxygen Not Included Multiplayer"
