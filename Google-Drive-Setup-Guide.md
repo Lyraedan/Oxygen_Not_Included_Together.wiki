@@ -97,8 +97,8 @@ If done correctly the game will detect this and automate the setup.
 3. **What if I get “Access blocked” or 403 access_denied?**  
    → Make sure you added your Google account to the **Test Users** in the consent screen.
 
-4. **Why do we have to do this?**
-   → Google Drive is used because otherwise hosts will be limited to a max world size of 10mb. Using google drive essentials introduces a middleman between the host and the client to provide the world to users in the session. This completely eradicates the 10mb limit allowing synchronization of worlds of any size.
+4. **Why do we have to use Google Drive?**  
+   → Google Drive is used because otherwise hosts will be limited to a max world size of 10mb. Using Google Drive essentially introduces a middleman between the host and the client to provide the world to users in the session. This completely eradicates the 10mb limit allowing synchronization of worlds of any size.
 
 ---
 
