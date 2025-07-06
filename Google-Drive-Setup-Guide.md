@@ -60,6 +60,7 @@ Welcome to the **ONI Multiplayer** Google Drive integration setup page! This gui
 ## Step 5: Place credentials.json
 
 Place the downloaded `credentials.json` file in the mod directory.
+> The mod directory is the folder to which the mod files are stored
 
 ```json
 "GoogleDrive": {
