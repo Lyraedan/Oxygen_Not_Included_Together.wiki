@@ -1,5 +1,7 @@
 Install DotNet Core 6.0.
 
+Open your terminalandenter the following commands:
+
 `sudo add-apt-repository ppa:dotnet/backports`
 
 Press Enter
