@@ -8,11 +8,11 @@ Press Enter
 
 `sudo apt update`
 
-`sudo apt install dotnet-sdk-6.0`
+`sudo apt install -y dotnet-sdk-6.0`
 
-`sudo apt install dotnet-runtime-6.0`
+`sudo apt install -y dotnet-runtime-6.0`
 
-`sudo apt install aspnetcore-runtime-6.0`
+`sudo apt install -y aspnetcore-runtime-6.0`
 
 You can validate they are installed with:
 
@@ -34,3 +34,9 @@ Once all that is done, if you still can't build. You **MAY** need to open Rider 
 Settings -> Toolset and Build -> .NET CLI executable path
 
 If you see  /home/your_name/.dotnet/dotnet and have the option to use one in /var/run/host/usr/lib/dotnet/dotnet you'll wanna use the /var/run/host one instead.
+
+You might also need dotnet 8.0. If you do run these commands
+
+`sudo apt install -y dotnet-sdk-8.0`
+`sudo apt install -y dotnet-runtime-8.0`
+`sudo apt install -y aspnetcore-runtime-8.0`
