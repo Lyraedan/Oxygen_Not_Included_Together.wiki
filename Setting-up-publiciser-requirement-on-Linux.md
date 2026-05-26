@@ -21,7 +21,8 @@ You can validate they are installed with:
 `dotnet --list-sdks`
 
 
-Finally if you're using a flatpack version of Rider. MAKE SURE it has access to your steam folder. 
+Finally if you're using a flatpack version of Rider. MAKE SURE it has access to your steam folder.
+> Or where ever your game is installed
 
 Example:
 
