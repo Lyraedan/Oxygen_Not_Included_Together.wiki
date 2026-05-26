@@ -30,6 +30,7 @@ Example:
 
 # Notes
 Once all that is done, if you still can't build. You **MAY** need to open Rider and go to:
+
 Settings -> Toolset and Build -> .NET CLI executable path
 
 If you see  /home/<your name>/.dotnet/dotnet and have the option to use one in /var/run/host/usr/lib/dotnet/dotnet you'll wanna use the /var/run/host one instead.
