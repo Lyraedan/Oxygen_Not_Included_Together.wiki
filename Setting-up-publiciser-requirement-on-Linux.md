@@ -14,15 +14,14 @@ Press Enter
 
 `sudo apt install aspnetcore-runtime-6.0`
 
-You can check with:
+You can validate they are installed with:
 
 `dotnet --list-runtimes`
 
 `dotnet --list-sdks`
 
-After validating they are installed
 
-If you're using a flatpack version of Rider. MAKE SURE it has access to your steam folder. 
+Finally if you're using a flatpack version of Rider. MAKE SURE it has access to your steam folder. 
 
 Example:
 
