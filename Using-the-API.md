@@ -15,7 +15,7 @@ Install the API from nuget via "ONI_Together_API" or build the dll and link your
 
 ## Detecting ONI Together
 
-Always gate multiplayer behaviour behind a presence check:
+Ideally, you should gate multiplayer behaviour behind a presence check:
 
 ```csharp
 using ONI_Together_API;
