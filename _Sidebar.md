@@ -1,6 +1,6 @@
 - [Home](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/Home)
 
-**Mod setup**
+**Mod development environment setup**
 
 - [Setting up publiciser requirement on Linux](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/Setting-up-publiciser-requirement-on-Linux)
 
