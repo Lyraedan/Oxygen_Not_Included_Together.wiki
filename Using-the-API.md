@@ -24,5 +24,6 @@ if (MP_Mod_Info.MultiplayerModPresent)
 {
     // ONI Together is loaded and enabled
 }
+```
 
 MP_Mod_Info.MainMpModType returns the main mod's UserMod2 Type (or null). Both members are safe to access at any time.
