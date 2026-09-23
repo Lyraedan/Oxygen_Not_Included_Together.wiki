@@ -72,7 +72,7 @@ int existing = NetIdentityHelper.GetNetId(gameObject);
 // Assign a NetId, creating and registering an identity if needed.
 int netId = NetIdentityHelper.AddNetId(gameObject);
 
-// Assign a preferred NetId, or fetch the existing one.
+// Add a new NetworkIdentity, or fetch the existing one.
 int preferred = NetIdentityHelper.AddOrGetNetId(gameObject, preferredId);
 
 // Override the existing id on the game object with a new one.
