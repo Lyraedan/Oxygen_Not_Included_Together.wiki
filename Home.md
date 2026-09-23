@@ -8,7 +8,7 @@ Every API call is reflection-based and **null-safe**: it degrades to a no-op (re
 Find on nuget as "ONI_Together_API" or download the API dll from Releases and link it to your mod.
 ```
 
-## Documentation
+## Documentation (Only accurate post 0.8)
 
 | Page | What it covers |
 |------|----------------|
