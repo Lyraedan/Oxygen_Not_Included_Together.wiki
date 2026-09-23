@@ -52,15 +52,31 @@ if (NetworkIdentityRegistryAPI.TryGetComponent<PrimaryElement>(netId, out var pr
 }
 ```
 
-## Getting a `NetId` on the host
+## Getting and assigning a `NetId`
 
-When creating objects yourself, ensure a `NetworkIdentity` exists. The internal helper (wired when the API is bridged) is:
+When creating objects yourself, ensure a `NetworkIdentity` exists. `NetIdentityHelper` (namespace `Shared.Helpers`) is wired up when the API is bridged and gives you fine-grained control over that identity. All methods return `0` when ONI Together isn't loaded or no identity is present.
+
+| Method | Description |
+|--------|-------------|
+| `GetNetId(GameObject go)` | Reads the existing `NetId` **without** creating or registering a `NetworkIdentity`. Returns `0` if none exists. |
+| `AddNetId(GameObject go)` | Adds a `NetworkIdentity` if missing, registers it if it has no `NetId`, and returns the resolved `NetId`. |
+| `AddOrGetNetId(GameObject go, int preferredId = 0)` | Same as `AddNetId`, but forces `preferredId` when it is non-zero. |
+| `OverrideNetId(GameObject go, int netId)` | If a `NetworkIdentity` exists, override its `NetId` to `netId`. |
 
 ```csharp
 using Shared.Helpers;
 
-int netId = NetIdentityHelper.AddOrGetNetId(gameObject);      // assign or fetch
-int same  = NetIdentityHelper.OverrideNetId(gameObject, id);  // force a specific id
+// Read-only lookup — does not create an identity.
+int existing = NetIdentityHelper.GetNetId(gameObject);
+
+// Assign a NetId, creating and registering an identity if needed.
+int netId = NetIdentityHelper.AddNetId(gameObject);
+
+// Assign a preferred NetId, or fetch the existing one.
+int preferred = NetIdentityHelper.AddOrGetNetId(gameObject, preferredId);
+
+// Override the existing id on the game object with a new one.
+int forced = NetIdentityHelper.OverrideNetId(gameObject, id);
 ```
 
 > For most cases prefer `SpawnUtilsAPI.KNetInstantiate`, which handles identity assignment and replication for you.
