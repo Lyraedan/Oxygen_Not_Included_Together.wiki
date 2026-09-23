@@ -7,8 +7,8 @@
 | `InSession` | `bool` | True while a multiplayer session is active |
 | `IsHost` | `bool` | True if the local player is the host |
 | `IsClient` | `bool` | True if the local player is a client |
-| `LocalUserID` | `ulong` | Local player's user/Steam id |
-| `HostUserID` | `ulong` | Host's user/Steam id |
+| `LocalUserID` | `ulong` | Local player's user id |
+| `HostUserID` | `ulong` | Host's user id |
 | `MultiplayerModPresent` | `bool` | Forwarded from `MP_Mod_Info` |
 
 ## Methods
