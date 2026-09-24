@@ -50,7 +50,7 @@ private int _counter;
 | `SendMode` | `0` (`Unreliable`) | `PacketSendMode` value |
 
 - Maximum **64** `[SyncVar]` fields per behaviour.
-- The host replicates changed SyncVars to clients on each `SyncInterval` tick.
+- The host replicates changed SyncVars to clients on each `SyncInterval` tick or if the value changes using a dirty bit mask.
 
 ### `[Command]` — client → host
 
