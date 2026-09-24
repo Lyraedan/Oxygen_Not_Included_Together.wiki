@@ -20,6 +20,7 @@ public abstract class NetworkBehaviour : KMonoBehaviour
     protected bool isClient  { get; }
     protected bool inSession { get; }
 
+    // inSession must be true for these to function
     protected void CallCommand(string methodName, params object[] args);
     protected void CallClientRpc(string methodName, params object[] args);
     protected void CallTargetRpc(ulong targetPlayer, string methodName, params object[] args);
