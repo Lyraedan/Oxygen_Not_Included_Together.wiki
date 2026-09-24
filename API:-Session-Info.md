@@ -1,5 +1,8 @@
 `SessionInfoAPI` exposes the current multiplayer session state. All members are safe to read when ONI Together is absent (they return `false` / `0`).
 
+Namespaces:
+- `ONI_Together_API` → `SessionInfoAPI`
+
 ## Properties
 
 | Member | Type | Description |
