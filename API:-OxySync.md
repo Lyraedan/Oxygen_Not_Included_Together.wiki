@@ -16,7 +16,7 @@ public abstract class NetworkBehaviour : KMonoBehaviour
     public int BehaviourId  { get; set; } = -1;    // assigned automatically on spawn
     public virtual int NetId { get; set; }         // backed by the GameObject's NetworkIdentity
 
-    protected bool isServer  { get; }              // computed from session state
+    protected bool isServer  { get; }
     protected bool isClient  { get; }
     protected bool inSession { get; }
 
