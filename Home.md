@@ -13,6 +13,7 @@ Find on nuget as "ONI_Together_API" or download the API dll from Releases and li
 | Page | What it covers |
 |------|----------------|
 | [API: Getting Started](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/API:-Getting-Started) | Set up a mod that uses the API and detect ONI Together |
+| [API: Game Events](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/API:-Game-Events) | Subscribe to session, connection and player join/leave events |
 | [API: Session Info](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/API:-Session-Info) | Session state, host/client checks, user IDs, player cursor/colour |
 | [API: Custom Packets](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/API:-Custom-Packets) | `IPacket`, registration, send modes, `PacketSenderAPI` |
 | [API: Spawning and Entities](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/API:-Spawning-and-Entities) | Host-authoritative spawning and `NetId` lookups |
