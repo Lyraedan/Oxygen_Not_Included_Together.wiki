@@ -3,6 +3,7 @@
 Namespaces:
 - `ONI_Together_API.Misc` → `SpawnUtilsAPI`
 - `ONI_Together_API.Networking` → `NetworkIdentityRegistryAPI`
+- `Shared.Helpers` → `NetIdentityHelper`
 
 ## Spawning networked entities
 
@@ -58,7 +59,7 @@ if (NetworkIdentityRegistryAPI.TryGetComponent<PrimaryElement>(netId, out var pr
 
 ## Getting and assigning a `NetId`
 
-When creating objects yourself, ensure a `NetworkIdentity` exists. `NetIdentityHelper` (namespace `Shared.Helpers`) is wired up when the API is bridged and gives you fine-grained control over that identity. All methods return `0` when ONI Together isn't loaded or no identity is present.
+When creating objects yourself, ensure a `NetworkIdentity` exists. `NetIdentityHelper` is wired up when the API is bridged and gives you fine-grained control over that identity. All methods return `0` when ONI Together isn't loaded or no identity is present.
 
 | Method | Description |
 |--------|-------------|
