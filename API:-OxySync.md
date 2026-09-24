@@ -90,7 +90,7 @@ Class-level `[InterestGroup(Group = n)]` sets the default group for SyncVars and
 ## Calling remote methods
 
 Call the generated helpers rather than invoking RPC methods directly:
-
+> You must be in a session for these to work.
 ```csharp
 CallCommand(nameof(CmdSetCounter), 5);
 CallCommand(() => CmdSetCounter(5));            // expression overload
