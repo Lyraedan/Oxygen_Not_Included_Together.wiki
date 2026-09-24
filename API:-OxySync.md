@@ -11,15 +11,21 @@ Namespaces:
 ```csharp
 public abstract class NetworkBehaviour : KMonoBehaviour
 {
-    public float SyncInterval = 0.5f;
-    public int InterestGroup { get; set; } = -1;
-    public int BehaviourId  { get; set; } = -1;
-    public virtual int NetId { get; set; }
+    public float SyncInterval = 0.5f;              // seconds between SyncVar ticks
+    public int InterestGroup { get; set; } = -1;   // -1 = every player
+    public int BehaviourId  { get; set; } = -1;    // assigned automatically on spawn
+    public virtual int NetId { get; set; }         // backed by the GameObject's NetworkIdentity
 
-    protected bool isServer { get; }
-    protected bool isClient { get; }
+    protected bool isServer  { get; }              // computed from session state
+    protected bool isClient  { get; }
     protected bool inSession { get; }
+
+    protected void CallCommand(string methodName, params object[] args);
+    protected void CallClientRpc(string methodName, params object[] args);
+    protected void CallTargetRpc(ulong targetPlayer, string methodName, params object[] args);
 }
+// Other members (send delegates, SyncVarField/CachedMethod collections, timestamp fields,
+// static event hooks) are internal plumbing and aren't needed to use the class.
 ```
 
 - `NetId` resolves through the object's `NetworkIdentity`. **The behaviour must live on an entity that has a `NetworkIdentity`** (e.g. spawned via `SpawnUtilsAPI.KNetInstantiate`).
