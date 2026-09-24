@@ -1,8 +1,11 @@
 ONI Together raises events on Klei's global `Game` event bus using hashed identifiers in `Shared.MP_HASHES`. Subscribe with `Game.Instance.Subscribe(...)` and unsubscribe with `Game.Instance.Unsubscribe(...)`.
 
-`MP_HASHES` lives in the `Shared` assembly, which is merged into `ONI_Together_API.dll`, so you can use it directly from a mod that references the NuGet package. Each `ModHashes` implicitly converts to `GameHashes` / `int`, so it can be passed straight to the game's event API. Hashes are derived from a stable string name, so the same `MP_HASHES` constant resolves to the same id on every peer.
+`MP_HASHES` lives in the `Shared` assembly, which is merged into `ONI_Together_API.dll`, so you can use it directly from a mod that references the API. Each `ModHashes` implicitly converts to `GameHashes` / `int`, so it can be passed straight to the game's event API. Hashes are derived from a stable string name, so the same `MP_HASHES` constant resolves to the same id on every peer.
 
 > These are local process events, not network broadcasts. Each peer raises them from its own session state, so keep your handler null-safe and guard with `inSession` / `isServer` where appropriate.
+
+Namespaces:
+- `Shared` → `MP_HASHES`
 
 ## Subscribing
 
