@@ -23,6 +23,7 @@ public abstract class NetworkBehaviour : KMonoBehaviour
     protected void CallCommand(string methodName, params object[] args);
     protected void CallClientRpc(string methodName, params object[] args);
     protected void CallTargetRpc(ulong targetPlayer, string methodName, params object[] args);
+    // Other variants available
 }
 // Other members (send delegates, SyncVarField/CachedMethod collections, timestamp fields,
 // static event hooks) are internal plumbing and aren't needed to use the class.
