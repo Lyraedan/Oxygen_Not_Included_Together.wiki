@@ -1,4 +1,8 @@
-`SpawnUtilsAPI` (namespace `ONI_Together_API.Misc`) lets the host create entities that are automatically assigned a `NetworkIdentity` and replicated to all clients. `NetworkIdentityRegistryAPI` (namespace `ONI_Together_API.Networking`) resolves those entities later by their network id (`NetId`).
+Namespaces:
+- `ONI_Together_API.Misc` → `SpawnUtilsAPI`
+- `ONI_Together_API.Networking` → `NetworkIdentityRegistryAPI`
+
+`SpawnUtilsAPI` lets the host create entities that are automatically assigned a `NetworkIdentity` and replicated to all clients. `NetworkIdentityRegistryAPI` resolves those entities later by their network id (`NetId`).
 
 ## Spawning networked entities
 
