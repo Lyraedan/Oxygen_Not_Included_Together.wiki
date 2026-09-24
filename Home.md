@@ -2,7 +2,11 @@ The **ONI Together API** is a NuGet package (`ONI_Together_API`) that lets third
 
 Every API call is reflection-based and **null-safe**: it degrades to a no-op (returns `false` / `null` / `0`) when ONI Together is not installed or enabled, so a single mod can support both singleplayer and multiplayer.
 
-## Installation
+## ONI Together Mod development environment setup
+
+- [Setting up publiciser requirement on Linux](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/Setting-up-publiciser-requirement-on-Linux) — build-environment setup for the ONI Together mod itself (not required to use the API)
+
+## Installing the API
 
 ```
 Find on nuget as "ONI_Together_API" or download the API dll from Releases and link it to your mod.
@@ -19,13 +23,8 @@ Find on nuget as "ONI_Together_API" or download the API dll from Releases and li
 | [API: Spawning and Entities](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/API:-Spawning-and-Entities) | Host-authoritative spawning and `NetId` lookups |
 | [API: OxySync](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/API:-OxySync) | High-level `NetworkBehaviour` with `[SyncVar]`, `[Command]`, `[ClientRpc]`, `[TargetRpc]` |
 
-## Mod setup
-
-- [Setting up publiciser requirement on Linux](https://github.com/Lyraedan/Oxygen_Not_Included_Together/wiki/Setting-up-publiciser-requirement-on-Linux) — build-environment setup for the ONI Together mod itself (not required to use the API)
-
 ## Links
 
-- [GitHub](https://github.com/Lyraedan/Oxygen_Not_Included_Together)
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3630759126)
 - [Discord](https://discord.gg/jpxveK6mmY)
 - [Trello Board](https://trello.com/b/kq7yVWyU/oxygen-not-included-together)
