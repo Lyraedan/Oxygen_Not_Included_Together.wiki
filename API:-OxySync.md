@@ -4,7 +4,7 @@ Namespaces:
 - `Shared.OxySync` → `NetworkBehaviour`
 - `Shared.OxySync.Attributes` → `SyncVarAttribute`, `CommandAttribute`, `ClientRpcAttribute`, `TargetRpcAttribute`, `ServerAttribute`, `ClientAttribute`, `InterestGroupAttribute`, `FixedInterestGroupAttribute`
 
-> The `Shared` assembly is merged into `ONI_Together_API.dll`, so this works directly from a mod that references the NuGet package.
+> The `Shared` assembly is merged into `ONI_Together_API.dll`, so this works directly from a mod that references the API.
 
 ## Base class
 
