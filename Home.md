@@ -1,6 +1,4 @@
-The **ONI Together API** is a NuGet package (`ONI_Together_API`) that lets third-party Oxygen Not Included mods add multiplayer features via **ONI Together**.
-
-Every API call is reflection-based and **null-safe**: it degrades to a no-op (returns `false` / `null` / `0`) when ONI Together is not installed or enabled, so a single mod can support both singleplayer and multiplayer.
+Welcome to the Wiki for Oxygen Not Included Together, here you will find documentation on the API and any extra bits that might be needed for getting your development environment up and running.
 
 ## ONI Together Mod development environment setup
 
