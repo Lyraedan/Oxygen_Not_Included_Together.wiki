@@ -6,7 +6,7 @@ The API is **reflection-based and null-safe**: every call degrades to a no-op (r
 
 ## Requirements
 
-- Oxygen Not Included with the ONI Together mod installed
+- Oxygen Not Included with the ONI Together mod installed and enabled.
 - .NET Standard 2.1 compatible project
 
 ## Installation
