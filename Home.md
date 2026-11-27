@@ -10,7 +10,7 @@ Welcome to the Wiki for Oxygen Not Included Together, here you will find documen
 Find on nuget as "ONI_Together_API" or download the API dll from Releases and link it to your mod.
 ```
 
-## Documentation (Only accurate post 0.8)
+## Documentation
 
 | Page | What it covers |
 |------|----------------|
