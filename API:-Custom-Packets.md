@@ -48,6 +48,33 @@ A `[Flags]` enum mapping to the underlying transport:
 | `UnreliableNoDelay` | 7 | Unreliable + immediate + no-delay. |
 | `Reliable` | 8 | Guaranteed and ordered. Good for events/state changes. |
 | `ReliableImmediate` | 9 | Reliable + immediate. |
+| `Priority` | 16 | Control lane. Sends off the default ordered channel (LiteNetLib: channel 1 instead of 0) so the packet isn't stuck behind the world stream. |
+| `ReliablePriority` | 24 | `Reliable` \| `Priority`. |
+| `ReliableImmediatePriority` | 25 | `Reliable` \| `Immediate` \| `Priority`. |
+
+> **Why `Priority` exists:** LiteNetLib delivers `ReliableOrdered` packets in order *per channel*, and everything used to share channel 0. With the world stream backed up, a pause or hard-sync packet could arrive minutes late while the client kept simulating. `Priority` gives session-control traffic its own lane that the world stream cannot block.
+
+Notes:
+
+- **`Priority` only matters for reliable sends.** LiteNetLib ignores the channel number for unreliable packets, so use `ReliablePriority` / `ReliableImmediatePriority` rather than bare `Priority`.
+- **Priority packets skip the optional send queue** (`EnablePacketQueue`), the same way latency-sensitive sends do. They go straight to the transport.
+- **Use it for control, not gameplay.** Good candidates: pause/speed/clock changes, hard-sync handshake, ready state, save-transfer chunks. Don't route regular world state through the control lane.
+- **Other transports may ignore the flag.** LiteNetLib implements the control lane; Steamworks ignores it; custom transports receive the raw flag in `ITransportServer.Send(..., int sendMode)` and can honour it if they have the concept.
+
+### Opting a packet in with `IPriorityPacket`
+
+Instead of passing the flag on every send, mark the packet type:
+
+```csharp
+using ONI_Together.Networking.Packets.Architecture;
+
+public class PausePacket : IPacket, IPriorityPacket
+{
+    // ...
+}
+```
+
+The transport ORs in `PacketSendMode.Priority` automatically, even if you send it with plain `ReliableImmediate`. For oversized packets the flag is applied *before* chunking, so the resulting `ChunkedPacket`s follow the same lane.
 
 ## Sending packets — `PacketSenderAPI`
 
