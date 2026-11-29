@@ -48,11 +48,11 @@ A `[Flags]` enum mapping to the underlying transport:
 | `UnreliableNoDelay` | 7 | Unreliable + immediate + no-delay. |
 | `Reliable` | 8 | Guaranteed and ordered. Good for events/state changes. |
 | `ReliableImmediate` | 9 | Reliable + immediate. |
-| `Priority` | 16 | Control lane. Sends off the default ordered channel (LiteNetLib: channel 1 instead of 0) so the packet isn't stuck behind the world stream. |
+| `Priority` | 16 | Control lane. Sends off the default ordered channel so the packet isn't stuck behind the world stream. |
 | `ReliablePriority` | 24 | `Reliable` \| `Priority`. |
 | `ReliableImmediatePriority` | 25 | `Reliable` \| `Immediate` \| `Priority`. |
 
-> **Why `Priority` exists:** LiteNetLib delivers `ReliableOrdered` packets in order *per channel*, and everything used to share channel 0. With the world stream backed up, a pause or hard-sync packet could arrive minutes late while the client kept simulating. `Priority` gives session-control traffic its own lane that the world stream cannot block.
+> **Why `Priority` exists: For example, ** LiteNetLib delivers `ReliableOrdered` packets in order *per channel*, and everything used to share channel 0. With the world stream backed up, a pause or hard-sync packet could arrive minutes late while the client kept simulating. `Priority` gives session-control traffic its own lane that the world stream cannot block.
 
 Notes:
 
@@ -60,6 +60,7 @@ Notes:
 - **Priority packets skip the optional send queue** (`EnablePacketQueue`), the same way latency-sensitive sends do. They go straight to the transport.
 - **Use it for control, not gameplay.** Good candidates: pause/speed/clock changes, hard-sync handshake, ready state, save-transfer chunks. Don't route regular world state through the control lane.
 - **Other transports may ignore the flag.** LiteNetLib implements the control lane; Steamworks ignores it; custom transports receive the raw flag in `ITransportServer.Send(..., int sendMode)` and can honour it if they have the concept.
+- Regarding custom transports: It is up to the developer of the transport to correctly map the priority channel.
 
 ### Opting a packet in with `IPriorityPacket`
 
