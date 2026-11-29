@@ -52,7 +52,7 @@ A `[Flags]` enum mapping to the underlying transport:
 | `ReliablePriority` | 24 | `Reliable` \| `Priority`. |
 | `ReliableImmediatePriority` | 25 | `Reliable` \| `Immediate` \| `Priority`. |
 
-> **Why `Priority` exists: For example, ** LiteNetLib delivers `ReliableOrdered` packets in order *per channel*, and everything used to share channel 0. With the world stream backed up, a pause or hard-sync packet could arrive minutes late while the client kept simulating. `Priority` gives session-control traffic its own lane that the world stream cannot block.
+> Why `Priority` exists For example: LiteNetLib delivers `ReliableOrdered` packets in order *per channel*, and everything used to share channel 0. With the world stream backed up, a pause or hard-sync packet could arrive minutes late while the client kept simulating. `Priority` gives session-control traffic its own lane that the world stream cannot block.
 
 Notes:
 
