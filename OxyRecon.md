@@ -1,5 +1,3 @@
-# OxyRecon
-
 **OxyRecon** is the reconciliation engine inside ONI Together. While OxySync keeps the live simulation in sync as things happen, OxyRecon is the periodic safety net that compares what the host and each client think exists in the world and repairs the differences.
 
 It lives under `ONI_Together/Networking/OxySync/OxyRecon/` and is **internal to the mod** — it is not part of `ONI_Together_API`, and third-party mods cannot reference it. It is also transport-agnostic: the engine works on hashes, records and byte arrays, and the owning OxySync behaviour moves those blobs over the network.
